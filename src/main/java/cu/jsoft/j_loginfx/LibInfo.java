@@ -11,9 +11,9 @@ package cu.jsoft.j_loginfx;
 public class LibInfo {
 
 	// Lib constants:
-	private static final String TITLE = "jloginfx";
-	private static final String VERSION = "1.0.0";
-	private static final String BUILD = "251221.02";
+	private static final String TITLE = "j_loginfx";
+	private static final String VERSION = "1.1.0";
+	private static final String BUILD = "260501.01";
 
 	/**
 	 * @return the TITLE

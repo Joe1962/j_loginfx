@@ -72,7 +72,7 @@ public class LoginMain {
 		this.errContentFont = errContentFont;
 	}
 
-	public String doLogin(Stage MyMainForm, String theTitle, String theSalt, String theSecKey, byte[] theIV) throws IOException {
+	public String doLogin(Stage MyMainForm, String theTitle, String theSalt, String theSecKey, byte[] theIV, String lastUser) throws IOException {
 		this.theOwnerForm = MyMainForm;
 		this.theTitle = theTitle;
 		this.theSalt = theSalt;
@@ -131,6 +131,7 @@ public class LoginMain {
 		loginController.setIV(theIV);
 		loginController.setDBConnHandler(dbConn);
 		loginController.setDialog(dialog);
+		loginController.setLastUser(lastUser);
 
 		// Show login dialog and wait for result:
 		Optional<ButtonType> result = dialog.showAndWait();

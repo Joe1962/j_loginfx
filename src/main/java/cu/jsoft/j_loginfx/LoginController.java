@@ -32,6 +32,7 @@ public class LoginController {
 	private String SecKeyStr;
 	private byte[] IV;
 	private DBConnectionHandler DBConnHandler;
+	private String LastUser = "";
 
 	@FXML
 	private Label lblTitle;
@@ -43,7 +44,6 @@ public class LoginController {
 	private Label errorLabel;
 
 	public void initialize() throws IOException {
-		String LastUser = "";
 		String VersionString = "";
 	}
 
@@ -57,6 +57,11 @@ public class LoginController {
 
 		// Get list of user names:
 		setUserList(loadUsers());
+
+		// Select last user if any:
+		if (!LastUser.isBlank()) {
+			cmbUser.getSelectionModel().select(LastUser);
+		}
 
 		// Set focus on password field:
 		Platform.runLater(() -> passwordField.requestFocus());
@@ -91,6 +96,13 @@ public class LoginController {
 	 */
 	public void setDBConnHandler(DBConnectionHandler DBConnHandler) {
 		this.DBConnHandler = DBConnHandler;
+	}
+
+	/**
+	 * @param LastUser the LastUser to set
+	 */
+	public void setLastUser(String LastUser) {
+		this.LastUser = LastUser;
 	}
 
 	private int countUsers() {
