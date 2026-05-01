@@ -1,6 +1,7 @@
 CHANGELOG j_loginfx:
 
 260501:
+	LoginMain.doLogin: now calls loginController.setLastUser *before* loginController.setDialog.
 	LoginControllerinitialize.: Now selects lastUser in cmbUser if valid String.
 	LoginController: Added field lastUser and setter.
 	LoginMain.doLogin: Now sets lastUser in loginController before showing LOGIN dialog.

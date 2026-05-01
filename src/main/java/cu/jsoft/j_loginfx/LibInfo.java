@@ -12,8 +12,8 @@ public class LibInfo {
 
 	// Lib constants:
 	private static final String TITLE = "j_loginfx";
-	private static final String VERSION = "1.1.0";
-	private static final String BUILD = "260501.01";
+	private static final String VERSION = "1.1.1";
+	private static final String BUILD = "260501.02";
 
 	/**
 	 * @return the TITLE

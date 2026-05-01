@@ -130,8 +130,8 @@ public class LoginMain {
 		loginController.setSecKeyStr(theSecKey);
 		loginController.setIV(theIV);
 		loginController.setDBConnHandler(dbConn);
-		loginController.setDialog(dialog);
 		loginController.setLastUser(lastUser);
+		loginController.setDialog(dialog);
 
 		// Show login dialog and wait for result:
 		Optional<ButtonType> result = dialog.showAndWait();
