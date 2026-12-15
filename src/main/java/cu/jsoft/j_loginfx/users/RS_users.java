@@ -4,10 +4,10 @@
  */
 package cu.jsoft.j_loginfx.users;
 
-import cu.jsoft.j_dbfx.RS;
+import cu.jsoft.j_dbfx.RS_old;
 import cu.jsoft.j_utilsfx.global.FLAGS;
 import cu.jsoft.j_utilsfx.security.SUB_Protect;
-import static cu.jsoft.j_utilsfx.subs.SUB_UtilsNotifications.echoClassMethodComment;
+import static cu.jsoft.j_utilsfx.utils.SUB_UtilsNotifications.echoClassMethodComment;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
@@ -20,7 +20,7 @@ import java.util.UUID;
  * This class should encapsulate all work with the sys_users table.
  *
  */
-public class RS_users extends RS {
+public class RS_users extends RS_old {
 	private UUID MyID;
 
 	public RS_users() {

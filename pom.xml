@@ -3,7 +3,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>cu.jsoft</groupId>
 	<artifactId>j_loginfx</artifactId>
-	<version>1.0</version>
+	<version>1.1</version>
 	<packaging>jar</packaging>
 	<dependencies>
 		<dependency>
@@ -109,13 +109,13 @@
 		</dependency>
 	 <dependency>
 	  <groupId>${project.groupId}</groupId>
-	  <artifactId>j_dbfx</artifactId>
-	  <version>${project.version}</version>
+	  <artifactId>j_utilsfx</artifactId>
+	  <version>1.9.1</version>
 	 </dependency>
 	 <dependency>
 	  <groupId>${project.groupId}</groupId>
-	  <artifactId>j_utilsfx</artifactId>
-	  <version>1.4.1</version>
+	  <artifactId>j_dbfx</artifactId>
+	  <version>1.0.19</version>
 	 </dependency>
 	</dependencies>
 	<properties>
