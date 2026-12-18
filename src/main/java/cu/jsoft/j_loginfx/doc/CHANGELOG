@@ -1,5 +1,7 @@
 CHANGELOG j_loginfx:
 
+261218
+	Changed own libs dependency versions to 1.0.0 to try and avoid dependency hell.
 261215
 	Updated for changes in dependency libraries.
 260501:
